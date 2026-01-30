@@ -1,0 +1,125 @@
+---
+title: Quickstart Guide
+description: Set up your Madworlds account and create your first documentation space in minutes. Follow these steps to get up and running quickly.
+---
+
+## Prerequisites
+
+<Callout kind="info" title="Before You Begin">
+Ensure you have:
+- A modern web browser (Chrome, Firefox, Safari, or Edge)
+- An email address for account verification
+- Optional: GitHub account for repository imports
+</Callout>
+
+Madworlds makes it easy to organize your project documentation. Complete the setup in under 5 minutes.
+
+## Create Your Madworlds Account
+
+Sign up quickly to access your dashboard.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Navigate to `https://dashboard.madworlds.com` and click **Sign Up**.
+  </Step>
+
+  <Step title="Enter Your Details" icon="user">
+    Provide your email, name, and password. Accept the terms of service.
+  </Step>
+
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link from Madworlds and click it to activate your account.
+  </Step>
+</Steps>
+
+## Set Up Your First Project Space
+
+Once logged in, create a dedicated space for your project docs.
+
+<Steps>
+  <Step title="Create New Space" icon="plus">
+    From the dashboard, click **New Space** and enter a name like "My Project Docs".
+  </Step>
+
+  <Step title="Configure Basics" icon="settings">
+    Add a description and select your brand color (`#3B82F6`). Save the space.
+  </Step>
+</Steps>
+
+## Import Initial Documentation
+
+Populate your space with content using these methods.
+
+<Tabs>
+  <Tab title="Manual Editor" icon="edit-3">
+    Click **New Page** in your space. Use the visual editor to add markdown content.
+
+    ```
+
+    # Welcome to My Project
+
+    This is your first documentation page.
+    ```
+
+  </Tab>
+
+  <Tab title="GitHub Import" icon="github">
+    Connect your GitHub repo.
+
+    <CodeGroup tabs="CLI,Web">
+      ```bash
+      npx madworlds-cli import --repo owner/my-repo --space my-project-docs
+      ```
+      ```javascript
+      // Using Node.js SDK
+      const Madworlds = require('madworlds-sdk');
+      const client = new Madworlds({ apiKey: 'YOUR_API_KEY' });
+      await client.spaces.importFromGitHub('owner/my-repo', 'my-project-docs');
+      ```
+    </CodeGroup>
+  </Tab>
+
+  <Tab title="Markdown Upload" icon="upload">
+    Drag and drop `.md` files into the **Import** section. Madworlds auto-generates the structure.
+  </Tab>
+</Tabs>
+
+## Basic Navigation and Editing
+
+Learn core interactions.
+
+<Columns cols={2}>
+  <Card title="Navigation" icon="menu">
+    Use the sidebar to browse spaces and pages. Search with `Cmd/Ctrl + K`.
+  </Card>
+
+  <Card title="Editing" icon="edit">
+    Edit in real-time with live preview. Use slash commands like `/image` for quick inserts.
+  </Card>
+</Columns>
+
+<Expandable title="Common Editing Shortcuts" default-open="true">
+  - `Cmd/Ctrl + B`: Bold text
+  - `Cmd/Ctrl + K`: Insert link
+  - `Cmd/Ctrl + Enter`: Preview mode
+</Expandable>
+
+## Next Steps
+
+<Callout kind="tip" title="What's Next?">
+Explore advanced features like custom domains, API integrations, and team collaboration.
+</Callout>
+
+<Columns cols={3}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your spaces with API keys and SSO.
+  </Card>
+
+  <Card title="Customization" icon="palette" href="/configuration">
+    Configure themes and workflows.
+  </Card>
+
+  <Card title="API Reference" icon="code" href="/guides/api">
+    Automate with our REST API.
+  </Card>
+</Columns>

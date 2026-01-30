@@ -1,0 +1,135 @@
+---
+title: Changelog
+description: Track the latest updates and improvements in Madworlds. Review recent releases and what's coming next.
+---
+
+## Recent Releases
+
+Stay informed about the latest enhancements, bug fixes, and new capabilities in Madworlds. You can find detailed release notes below, organized by version. Each release includes semantic versioning to help you understand the impact of updates.
+
+<Callout kind="info">
+  Subscribe to our RSS feed or GitHub releases at <Card title="GitHub" icon="github" href="https://github.com/madworlds/docs/releases" target="_blank">View all releases</Card> to get notified of new versions automatically.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for documentation editing, allowing multiple team members to work simultaneously.
+- Introduced version history and rollback functionality for pages.
+
+## Improvements
+
+- Enhanced search with fuzzy matching and syntax highlighting for code blocks.
+- Optimized performance for large documentation sites with lazy loading.
+
+## Bug Fixes
+
+- Fixed rendering issues with nested JSX components in MDX pages.
+- Resolved mobile responsiveness problems in navigation menus.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated custom domains support for your documentation sites.
+- Added analytics dashboard to track page views and user engagement.
+
+## Bug Fixes
+
+- Corrected authentication flow errors during OAuth login.
+- Patched security vulnerability in webhook endpoints.
+
+## Improvements
+
+- Updated UI components with better dark mode support.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## Initial Release
+
+- Core documentation management system with MDX support.
+- Full-text search across all projects.
+- API for programmatic documentation updates.
+
+## Breaking Changes
+
+- Migrated to new authentication system; update your API keys.
+
+</Update>
+
+## Upcoming Roadmap
+
+Discover what's next for Madworlds. These features are in active development or planned for future releases.
+
+<Columns cols={3}>
+  <Card title="AI Assistant" icon="bot" href="/docs/ai-features">
+    Automated content generation and summarization powered by AI.
+  </Card>
+  <Card title="Advanced Workflows" icon="git-branch" href="/docs/workflows">
+    Custom approval processes and CI/CD integration for docs.
+  </Card>
+  <Card title="Multi-Language" icon="globe" href="/docs/i18n">
+    Full internationalization support with auto-translation.
+  </Card>
+</Columns>
+
+## How to Upgrade
+
+Follow these steps to update your Madworlds instance to the latest version.
+
+<Steps>
+  <Step title="Check Current Version" icon="package">
+    Run the version check command:
+    
+````bash
+npx madworlds-cli version
+````
+    
+    This displays your installed version.
+  </Step>
+  
+  <Step title="Update CLI" icon="download">
+    <Tabs>
+      <Tab title="npm" icon="package">
+````bash
+npm install -g @madworlds/cli@latest
+````
+      </Tab>
+      <Tab title="yarn" icon="package">
+````bash
+yarn global add @madworlds/cli@latest
+````
+      </Tab>
+    </Tabs>
+  </Step>
+  
+  <Step title="Deploy Changes" icon="rocket">
+    Redeploy your documentation site:
+    
+````bash
+madworlds deploy
+````
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Always test updates in a staging environment first. Check the [migration guide](/docs/migration) for version-specific instructions.
+</Callout>
+
+<Expandable title="Contribute to the Changelog" default-open="false">
+  You can submit pull requests to add your own entries. Fork the repo, create a branch, and use this template for new updates:
+  
+````mdx
+<Update label="YYYY-MM-DD" description="vX.Y.Z" tags={["feature"]}>
+
+## New Features
+- Your feature here
+
+</Update>
+````
+</Expandable>
